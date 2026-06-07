@@ -1,0 +1,670 @@
+[
+  {
+    "ContainingType": "ZoomRide.API.Controllers.AuthController",
+    "Method": "GetHelpdeskContact",
+    "RelativePath": "api/auth/helpdesk-contact",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.AuthController",
+    "Method": "Login",
+    "RelativePath": "api/auth/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "loginDto",
+        "Type": "ZoomRide.Core.DTOs.LoginDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.AuthController",
+    "Method": "GetMe",
+    "RelativePath": "api/auth/me",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.AuthController",
+    "Method": "UpdateProfile",
+    "RelativePath": "api/auth/profile",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "ZoomRide.Core.DTOs.UpdateProfileDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.AuthController",
+    "Method": "Register",
+    "RelativePath": "api/auth/register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "registerDto",
+        "Type": "ZoomRide.Core.DTOs.RegisterDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.CustomerController",
+    "Method": "GetActiveRide",
+    "RelativePath": "api/customer/active-ride",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.CustomerController",
+    "Method": "GetAvailableCabs",
+    "RelativePath": "api/customer/available-cabs",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cabTypeId",
+        "Type": "System.Nullable\u00601[[System.Guid, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "rideType",
+        "Type": "ZoomRide.Core.Entities.RideType",
+        "IsRequired": false
+      },
+      {
+        "Name": "seatsRequired",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pickupLat",
+        "Type": "System.Double",
+        "IsRequired": false
+      },
+      {
+        "Name": "pickupLng",
+        "Type": "System.Double",
+        "IsRequired": false
+      },
+      {
+        "Name": "dropLat",
+        "Type": "System.Double",
+        "IsRequired": false
+      },
+      {
+        "Name": "dropLng",
+        "Type": "System.Double",
+        "IsRequired": false
+      },
+      {
+        "Name": "pickupAddress",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "dropAddress",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.CustomerController",
+    "Method": "BookRide",
+    "RelativePath": "api/customer/book",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "ZoomRide.Core.DTOs.CreateBookingDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.CustomerController",
+    "Method": "GetCabTypes",
+    "RelativePath": "api/customer/cab-types",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.CustomerController",
+    "Method": "CancelRide",
+    "RelativePath": "api/customer/cancel/{rideId}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "rideId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "ZoomRide.Core.DTOs.CancelRideDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.CustomerController",
+    "Method": "ClearMyBookings",
+    "RelativePath": "api/customer/clear-all",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.CustomerController",
+    "Method": "GetFareEstimate",
+    "RelativePath": "api/customer/fare-estimate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "ZoomRide.API.Controllers.FareRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.CustomerController",
+    "Method": "GetHistory",
+    "RelativePath": "api/customer/history",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.CustomerController",
+    "Method": "RateDriver",
+    "RelativePath": "api/customer/rate-driver",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "ZoomRide.API.Controllers.RateDriverDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.CustomerController",
+    "Method": "GetMyRides",
+    "RelativePath": "api/customer/rides",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.CustomerController",
+    "Method": "GetMyTickets",
+    "RelativePath": "api/customer/tickets",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.CustomerController",
+    "Method": "CreateTicket",
+    "RelativePath": "api/customer/tickets",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "ZoomRide.Core.DTOs.CreateSupportTicketDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.DriverController",
+    "Method": "AcceptRide",
+    "RelativePath": "api/driver/accept/{rideId}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "rideId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.DriverController",
+    "Method": "GetActiveRide",
+    "RelativePath": "api/driver/active-ride",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.DriverController",
+    "Method": "GetActiveRides",
+    "RelativePath": "api/driver/active-rides",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.DriverController",
+    "Method": "GetHistory",
+    "RelativePath": "api/driver/history",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.DriverController",
+    "Method": "GetPendingRides",
+    "RelativePath": "api/driver/pending-rides",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.DriverController",
+    "Method": "UpdateProfile",
+    "RelativePath": "api/driver/profile",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "ZoomRide.Core.DTOs.UpdateDriverDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.DriverController",
+    "Method": "ToggleAvailability",
+    "RelativePath": "api/driver/toggle-availability",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.DriverController",
+    "Method": "UpdateParticipantStatus",
+    "RelativePath": "api/driver/update-participant-status/{participantId}",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "participantId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "status",
+        "Type": "ZoomRide.Core.Entities.ParticipantStatus",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.DriverController",
+    "Method": "UpdateStatus",
+    "RelativePath": "api/driver/update-status/{rideId}",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "rideId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "status",
+        "Type": "ZoomRide.Core.Entities.RideStatus",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.DriverController",
+    "Method": "VerifyOtp",
+    "RelativePath": "api/driver/verify-otp/{rideId}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "rideId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "ZoomRide.Core.DTOs.VerifyOtpDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.SuperAdminController",
+    "Method": "GetAnalytics",
+    "RelativePath": "api/superadmin/analytics",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.SuperAdminController",
+    "Method": "GetCabTypes",
+    "RelativePath": "api/superadmin/cab-types",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.SuperAdminController",
+    "Method": "CreateCabType",
+    "RelativePath": "api/superadmin/cab-types",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cabType",
+        "Type": "ZoomRide.Core.Entities.CabType",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.SuperAdminController",
+    "Method": "UpdateCabType",
+    "RelativePath": "api/superadmin/cab-types/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "cabType",
+        "Type": "ZoomRide.Core.Entities.CabType",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.SuperAdminController",
+    "Method": "DeleteCabType",
+    "RelativePath": "api/superadmin/cab-types/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.SuperAdminController",
+    "Method": "ToggleCabType",
+    "RelativePath": "api/superadmin/cab-types/{id}/toggle",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "ZoomRide.API.Controllers.ToggleRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.SuperAdminController",
+    "Method": "GetCustomers",
+    "RelativePath": "api/superadmin/customers",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.SuperAdminController",
+    "Method": "ApproveDriver",
+    "RelativePath": "api/superadmin/drivers/{id}/approve",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.SuperAdminController",
+    "Method": "RejectDriver",
+    "RelativePath": "api/superadmin/drivers/{id}/reject",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "ZoomRide.API.Controllers.RejectRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.SuperAdminController",
+    "Method": "ToggleDriver",
+    "RelativePath": "api/superadmin/drivers/{id}/toggle",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.SuperAdminController",
+    "Method": "GetApprovedDrivers",
+    "RelativePath": "api/superadmin/drivers/approved",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.SuperAdminController",
+    "Method": "GetPendingDrivers",
+    "RelativePath": "api/superadmin/drivers/pending",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.SuperAdminController",
+    "Method": "GetRejectedDrivers",
+    "RelativePath": "api/superadmin/drivers/rejected",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.SuperAdminController",
+    "Method": "GetRideHistory",
+    "RelativePath": "api/superadmin/rides/history",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.SuperAdminController",
+    "Method": "GetSettings",
+    "RelativePath": "api/superadmin/settings",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.SuperAdminController",
+    "Method": "UpdateSettings",
+    "RelativePath": "api/superadmin/settings",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "ZoomRide.API.Controllers.UpdateSettingsDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.SuperAdminController",
+    "Method": "GetAllTickets",
+    "RelativePath": "api/superadmin/tickets",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZoomRide.API.Controllers.SuperAdminController",
+    "Method": "UpdateTicketStatus",
+    "RelativePath": "api/superadmin/tickets/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "ZoomRide.Core.DTOs.UpdateSupportTicketDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
